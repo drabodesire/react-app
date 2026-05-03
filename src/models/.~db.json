@@ -1,0 +1,187 @@
+{
+  "pokemons": [
+    {
+      "id": 1,
+      "name": "Bulbizarre",
+      "hp": "250",
+      "cp": 5,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/001.png",
+      "types": [
+        "Plante",
+        "Poison"
+      ],
+      "created": "2026-05-02T13:49:13.441Z"
+    },
+    {
+      "id": 2,
+      "name": "Salamèche",
+      "hp": 28,
+      "cp": "66",
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/004.png",
+      "types": [
+        "Feu",
+        "Fée",
+        "Poison"
+      ],
+      "created": "2026-05-02T14:41:11.779Z"
+    },
+    {
+      "id": 3,
+      "name": "Carapuce",
+      "hp": 21,
+      "cp": "40",
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/007.png",
+      "types": [
+        "Eau",
+        "Insecte"
+      ],
+      "created": "2026-05-02T15:13:07.165Z"
+    },
+    {
+      "id": 4,
+      "name": "Aspicot",
+      "hp": 16,
+      "cp": 2,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/013.png",
+      "types": [
+        "Insecte",
+        "Poison"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Roucool",
+      "hp": 30,
+      "cp": 7,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/016.png",
+      "types": [
+        "Normal",
+        "Vol"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Rattata",
+      "hp": 18,
+      "cp": 6,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/019.png",
+      "types": [
+        "Normal"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Piafabec",
+      "hp": 14,
+      "cp": 5,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/021.png",
+      "types": [
+        "Normal",
+        "Vol"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Abo",
+      "hp": "160",
+      "cp": 4,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/023.png",
+      "types": [
+        "Poison"
+      ],
+      "created": "2026-05-02T14:09:08.122Z"
+    },
+    {
+      "id": 10,
+      "name": "Sabelette",
+      "hp": 19,
+      "cp": 3,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/027.png",
+      "types": [
+        "Normal"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Mélofée",
+      "hp": 25,
+      "cp": 5,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/035.png",
+      "types": [
+        "Fée"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Groupix",
+      "hp": 17,
+      "cp": 8,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/037.png",
+      "types": [
+        "Feu"
+      ]
+    },
+    {
+      "id": 1777742498717,
+      "hp": "10",
+      "cp": 10,
+      "name": "node",
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/185",
+      "types": [
+        "Normal",
+        "Electrik"
+      ],
+      "created": "2026-05-02T17:21:38.717Z"
+    },
+    {
+      "id": 1777750191386,
+      "hp": 100,
+      "cp": 10,
+      "name": "mane",
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/185.png",
+      "types": [
+        "Normal",
+        "Poison",
+        "Fée"
+      ],
+      "created": "2026-05-02T19:29:51.386Z"
+    },
+    {
+      "id": 1777769232889,
+      "hp": 100,
+      "cp": 10,
+      "name": "monde",
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/041.png",
+      "types": [
+        "Normal",
+        "Combat",
+        "Psy"
+      ],
+      "created": "2026-05-03T00:47:12.889Z"
+    },
+    {
+      "id": 1777769280823,
+      "hp": 100,
+      "cp": 10,
+      "name": "zon",
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/075.png",
+      "types": [
+        "Normal",
+        "Poison"
+      ],
+      "created": "2026-05-03T00:48:00.823Z"
+    },
+    {
+      "id": 1777811783921,
+      "hp": 100,
+      "cp": 10,
+      "name": "nouveau",
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/055.png",
+      "types": [
+        "Poison",
+        "Fée"
+      ],
+      "created": "2026-05-03T12:36:23.921Z"
+    }
+  ]
+}
